@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order fresh Indian snacks online">
+    <title>Order Now - Jain Snacks</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-pepper-hot"></i>
+                    <span>Jain Snacks</span>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="order.html" class="btn-order active">Order Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Order Now</h1>
+            <p>Fresh snacks delivered to your doorstep</p>
+        </div>
+    </section>
+
+    <!-- Order Methods -->
+    <section class="order-methods">
+        <div class="container">
+            <h2 class="section-title">How to Order</h2>
+            <div class="methods-grid">
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp Order</h3>
+                    <p>Quick and easy ordering through WhatsApp</p>
+                    <a href="https://wa.me/917275980320?text=Hello! I want to order snacks" class="btn btn-primary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>Speak directly with our team</p>
+                    <a href="tel:+917275980320" class="btn btn-primary">
+                        <i class="fas fa-phone"></i> Call +91 72759 80320
+                    </a>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Order</h3>
+                    <p>Send us your order details via email</p>
+                    <a href="mailto:orders@desisnacks.com" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Email Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Order Form -->
+    <section class="quick-order">
+        <div class="container">
+            <div class="order-form-wrapper">
+                <h2>Quick Order Form</h2>
+                <p>Fill out the form below and we'll get back to you shortly</p>
+                
+                <form class="order-form" id="orderForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="customerName">Your Name *</label>
+                            <input type="text" id="customerName" name="customerName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customerPhone">Phone Number *</label>
+                            <input type="tel" id="customerPhone" name="customerPhone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerEmail">Email Address</label>
+                        <input type="email" id="customerEmail" name="customerEmail">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="deliveryAddress">Delivery Address *</label>
+                        <textarea id="deliveryAddress" name="deliveryAddress" rows="3" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Select Items *</label>
+                        <div class="items-checklist">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="items" value="Gujarati Dhokla">
+                                <span>Gujarati Dhokla (₹250/kg)</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="items" value="Mathri">
+                                <span>Mathri (₹300/kg)</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="items" value="Lachha Mathri">
+                                <span>Lachha Mathri (₹350/kg)</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="items" value="Dal Samosa">
+                                <span>Dal Samosa (₹350/kg)</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="items" value="Kachori">
+                                <span>Kachori (₹280/kg)</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="items" value="Sev">
+                                <span>Sev (₹320/kg)</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="items" value="Chakli">
+                                <span>Chakli (₹340/kg)</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="items" value="Bombay Mixture">
+                                <span>Bombay Mixture (₹290/kg)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="orderDetails">Order Details / Quantity *</label>
+                        <textarea id="orderDetails" name="orderDetails" rows="4" placeholder="Please specify quantities for each item (e.g., 1kg Dhokla, 10 pieces Samosa)" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="deliveryDate">Preferred Delivery Date</label>
+                        <input type="date" id="deliveryDate" name="deliveryDate">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="specialInstructions">Special Instructions</label>
+                        <textarea id="specialInstructions" name="specialInstructions" rows="2" placeholder="Any special requests or dietary requirements"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <i class="fas fa-shopping-cart"></i> Place Order
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Info -->
+    <section class="delivery-info">
+        <div class="container">
+            <h2 class="section-title">Delivery Information</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Delivery Time</h3>
+                    <p>Same day delivery for orders placed before 2 PM</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-rupee-sign"></i>
+                    <h3>Minimum Order</h3>
+                    <p>Minimum order value: ₹200</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Delivery Charges</h3>
+                    <p>Free delivery on orders above ₹500</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Payment</h3>
+                    <p>Cash on Delivery / UPI / Online Payment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Jain Snacks</h4>
+                    <p>Bringing authentic Indian and Gujarati snacks to your doorstep with love and tradition.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 72759 80320</li>
+                        <li><i class="fas fa-envelope"></i> sudhajain850@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Khatrana, Farrukhabad</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Jain Snacks. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/917275980320?text=Hello! I want to order snacks" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
